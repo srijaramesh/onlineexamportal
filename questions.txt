@@ -1,0 +1,31 @@
+What is the size of int in Java?
+1) 2 bytes
+2) 4 bytes
+3) 8 bytes
+4) Depends on system
+2
+An int in Java is always 4 bytes, regardless of system.
+
+What is the default value of a boolean variable?
+1) true
+2) false
+3) 0
+4) null
+2
+The default value of boolean is false.
+
+Which keyword is used to inherit a class in Java?
+1) this
+2) super
+3) extends
+4) implements
+3
+The extends keyword is used to inherit a class in Java.
+
+Which company developed Java?
+1) Apple
+2) Microsoft
+3) Sun Microsystems
+4) Oracle
+3
+Java was originally developed by Sun Microsystems in 1995.
